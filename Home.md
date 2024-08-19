@@ -2,33 +2,31 @@ Welcome to the thissystem wiki!
 
 中文：
 啊，我只想说，你有没有DevC++？
-或者小熊猫的也行！
+或者Red Panda C++的也行！
+(neovim || Vscode) + clang永远是最好的搭配!
 
 English:
-emm, there is a advice, it is:Have you got Dev-C++
-You can use it on the Red-Panda-C++ too!
+Ah, I just want to say, do you have DevC ++?
+Or Red Panda C++!
+(neovim | VScode) + clang is always the best match!
+
 
 Deutsch:
-Ah, ich wollte nur sagen, haben Sie DevC++?
-Oder vielleicht ist es von einem roten Panda C++!
+Ah, ich möchte nur sagen, haben Sie DevC + +?
+Oder Red Panda C + +!
+(Neovim | VScode) + clang ist immer die beste Übereinstimmung!
 
 Русский язык:
-А это, я просто хочу сказать, есть ли у вас DevC + +?
-Или панды тоже C++!
-
-日本語：
-あ、私はただ言いたいのは、あなたはDevC++を持っていますか？
-あるいはレッサーパンダのでもいい！
+Ах, я просто хочу сказать, у вас есть DevC + +?
+Или Красная Панда C + +!
+(neovim | VScode) + Clang всегда лучший матч!
 
 ဗာရမ်:
-Ah, ကျွန်တော် ပြောချင်တာက DevC++ ရှိလား။
-ဒါမှမဟုတ် အနီရောင် panda C++ ကနေ ဖြစ်နိုင်ပါတယ်။
+ငါပြောချင်တာကမင်းမှာ DevC ++ ရှိလား။
+ဒါမှမဟုတ်အနီရောင် Panda ကို C ++!
+(neovim | VScode) + clang သည် အမြဲတမ်း အကောင်းဆုံးပွဲဖြစ်သည်။
 
 中文（繁体）：
 啊，我只想說，你有沒有DevC++？
-或者小熊猫的也行！
-
-Esperanto:
-Ah, mi nur volas diri, ĉu vi havas DevC++?
-Aŭ eble ĝi estas el ruĝa pando C++!
-
+或者Red Panda C++的也行！
+(neovim || Vscode) + clang永遠是最好的搭配!
